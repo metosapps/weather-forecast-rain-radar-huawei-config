@@ -2,22 +2,46 @@
   "schema_version": 1,
   "package_name": "com.weather_forecast.accurate_live_weather.huawei",
   "store": "appgallery",
-  "revision": 3,
-  "global": {"maintenance_mode": false, "maintenance_message": "Weather Forecast Rain Radar is temporarily unavailable."},
-  "android": {"appgallery": {"min_supported_version_code": 1, "latest_version_code": 1, "update_mode": "none"}},
+  "revision": 4,
+  "global": {
+    "maintenance_mode": false,
+    "maintenance_message": "Weather Forecast Rain Radar is temporarily unavailable."
+  },
+  "android": {
+    "appgallery": {
+      "min_supported_version_code": 1,
+      "latest_version_code": 1,
+      "update_mode": "none"
+    }
+  },
   "links": {
     "support_email": "apps@appsmodule.com",
     "privacy_policy": "https://github.com/metosapps/weather-forecast-rain-radar-huawei-config/blob/main/PRIVACY.md",
     "terms": "https://github.com/metosapps/weather-forecast-rain-radar-huawei-config/blob/main/TERMS.md"
   },
-  "video": {"enabled": true, "url": "https://www.youtube.com/results?search_query=weather"},
-  "kill_switches": {"ads_enabled": false, "iap_checkout_enabled": true},
+  "video": {
+    "enabled": true,
+    "url": "https://www.youtube.com/results?search_query=weather"
+  },
+  "kill_switches": {
+    "ads_enabled": true,
+    "iap_checkout_enabled": true
+  },
   "ads": {
     "provider": "petal_ads",
-    "enabled": false,
+    "enabled": true,
     "interstitial_cooldown_seconds": 180,
-    "banner": {"enabled": false, "unit_id": ""},
-    "native": {"enabled": false, "unit_id": ""},
-    "interstitial": {"enabled": false, "unit_id": ""}
+    "banner": {
+      "enabled": true,
+      "unit_id": "s1v90hfp5g"
+    },
+    "native": {
+      "enabled": true,
+      "unit_id": "v3xcw6uwgf"
+    },
+    "interstitial": {
+      "enabled": true,
+      "unit_id": "b90bnkve91"
+    }
   }
 }
