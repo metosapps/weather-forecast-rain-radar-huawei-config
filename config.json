@@ -2,7 +2,7 @@
   "schema_version": 1,
   "package_name": "com.weather_forecast.accurate_live_weather.huawei",
   "store": "appgallery",
-  "revision": 2,
+  "revision": 3,
   "global": {"maintenance_mode": false, "maintenance_message": "Weather Forecast Rain Radar is temporarily unavailable."},
   "android": {"appgallery": {"min_supported_version_code": 1, "latest_version_code": 1, "update_mode": "none"}},
   "links": {
@@ -11,7 +11,7 @@
     "terms": "https://github.com/metosapps/weather-forecast-rain-radar-huawei-config/blob/main/TERMS.md"
   },
   "video": {"enabled": true, "url": "https://www.youtube.com/results?search_query=weather"},
-  "kill_switches": {"ads_enabled": false},
+  "kill_switches": {"ads_enabled": false, "iap_checkout_enabled": true},
   "ads": {
     "provider": "petal_ads",
     "enabled": false,
